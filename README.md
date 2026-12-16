@@ -81,7 +81,7 @@ settings and saves folder.
 | Vanilla | `TSGOG-PC-Vanilla.exe` | The base game, with only changed controls|
 
 ## Controls
-`keyboard controls are WIP because I don't gaf about keyboard`
+`Keyboard controls are WIP`
 
 | Action | Gamepad | Keyboard |
 |---|---|---|
